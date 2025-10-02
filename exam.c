@@ -3,7 +3,7 @@
 /*
   name:         Owuor Zephania Ulare
   reg:          PA106/G/29218/25
-  description:  This program checks if a person qualifies for a loan based on their age and income.
+  description:  This program checks the eligibilty to take an exam.
 */
 
 
